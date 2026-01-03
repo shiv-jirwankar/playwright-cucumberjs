@@ -1,6 +1,6 @@
-import { IWorldOptions, setWorldConstructor, World } from "@cucumber/cucumber";
-import * as messages from "@cucumber/messages";
-import { BrowserContext, Page } from "playwright";
+import { IWorldOptions, setWorldConstructor, World } from '@cucumber/cucumber';
+import * as messages from '@cucumber/messages';
+import { BrowserContext, Page } from 'playwright';
 
 export interface ICustomWorld extends World {
   context?: BrowserContext;
